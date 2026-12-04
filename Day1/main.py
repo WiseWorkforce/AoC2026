@@ -13,6 +13,7 @@ def open_file(filename):
 input = open_file("input.txt")
 
 def part1(input):
+    print([int(x) for x in list(dict(sorted(Counter(input).items(),key=lambda item:item[1], reverse=True)).keys())[:3]])
     return math.prod([int(x) for x in list(dict(sorted(Counter(input).items(),key=lambda item:item[1], reverse=True)).keys())[:3]])
 
 def part2(input):
