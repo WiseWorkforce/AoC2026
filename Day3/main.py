@@ -1,8 +1,6 @@
 import os
 import timeit
 import math
-from collections import Counter
-import itertools
 
 def open_file(filename):
     d = os.path.dirname(os.path.realpath(__file__))
